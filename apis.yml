@@ -1,0 +1,30 @@
+aid: richteg-com
+name: RICHTEG
+description: 'RICHTEG is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/richteg-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://richteg.com/
+- type: Documentation
+  url: https://richteg.com/guides/
+x-submission-notes: 'Company data from official European registers (CZ/SK in depth: due diligence, financials,
+  bank account check, public contracts), train and long-distance bus journeys, more agent data services.
+  OpenAPI 3.1 https://richteg.com/openapi.json (200, 290 KB); MCP https://mcp.richteg.com/mcp (answers
+  JSON-RPC); MCP docs https://richteg.com/docs/mcp/ ; llms.txt. Fixed per-call price via x402 (USDC) or
+  prepaid card credits; no subscription. Prague-based.'
