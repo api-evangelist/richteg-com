@@ -64,5 +64,122 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RICHTEG is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://richteg.com/
+RICHTEG provides real‑world intelligence for AI agents, offering data on European train and long‑distance bus journeys, company due‑diligence, financial statements, motorway vignette information, and web pages rendered as Markdown. The service includes on‑chain pricing and supports one free call per day, after which usage is billed per call via card credits or USDC using the x402 payment method. Based in Prague, RICHTEG aims to streamline access to transport and corporate data for automated agents.
+
+**Areas:** AI data · Transit · Company enrichment · Due diligence · Crypto prices · Markets
+
+## RICHTEG on APIs.io
+
+Everything profiled for RICHTEG is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/richteg-com/](https://apis.io/providers/richteg-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [RICHTEG Company API](https://apis.io/apis/richteg-com/richteg-com-company-api/) — The company API from RICHTEG, for company.
+- [RICHTEG Crypto API](https://apis.io/apis/richteg-com/richteg-com-crypto-api/) — The crypto API from RICHTEG, for crypto.
+- [RICHTEG Energy API](https://apis.io/apis/richteg-com/richteg-com-energy-api/) — The energy API from RICHTEG, for energy.
+- [RICHTEG Health API](https://apis.io/apis/richteg-com/richteg-com-health-api/) — The Health API from RICHTEG, for health.
+- [RICHTEG Macro API](https://apis.io/apis/richteg-com/richteg-com-macro-api/) — The macro API from RICHTEG, for macro.
+- [RICHTEG Payments API](https://apis.io/apis/richteg-com/richteg-com-payments-api/) — The payments API from RICHTEG, for payments.
+- [RICHTEG Security API](https://apis.io/apis/richteg-com/richteg-com-security-api/) — The security API from RICHTEG, for security.
+- [RICHTEG Tables API](https://apis.io/apis/richteg-com/richteg-com-tables-api/) — The tables API from RICHTEG, for tables.
+- [RICHTEG Trademarks API](https://apis.io/apis/richteg-com/richteg-com-trademarks-api/) — The trademarks API from RICHTEG, for trademarks.
+- [RICHTEG Transport API](https://apis.io/apis/richteg-com/richteg-com-transport-api/) — The transport API from RICHTEG, for transport.
+- [RICHTEG Vignette API](https://apis.io/apis/richteg-com/richteg-com-vignette-api/) — The vignette API from RICHTEG, for vignette.
+- [RICHTEG Web API](https://apis.io/apis/richteg-com/richteg-com-web-api/) — The web API from RICHTEG, for web.
+- [RICHTEG Web Search API](https://apis.io/apis/richteg-com/richteg-com-web-search-api/) — The web-search API from RICHTEG, for web-search.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RICHTEG Agentic Access](https://apis.io/agentic-access/richteg-com/richteg-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RICHTEG API Rules](https://apis.io/rules/richteg-com/richteg-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RICHTEG Authentication](https://apis.io/security/richteg-com/richteg-com-authentication/)
+- [RICHTEG Domain Security](https://apis.io/security/richteg-com/richteg-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RICHTEG Plans Pricing](https://apis.io/plans/richteg-com/richteg-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://richteg.com/)
+- [Documentation](https://richteg.com/guides/)
+- [API reference](https://richteg.com/openapi.json)
+- [Pricing](https://richteg.com/pricing/)
+- [Terms of service](https://richteg.com/terms/)
+- [Privacy policy](https://richteg.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 47.3** — developing · rubric 0.27.0 · scored 2026-12-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 61.7 |
+| Contract quality | 50.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 60.0 |
+
+**Agent readiness 37.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/richteg-com/](https://apis.io/providers/richteg-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RICHTEG: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/richteg-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
