@@ -66,13 +66,13 @@
 
 RICHTEG provides real‑world intelligence for AI agents, offering data on European train and long‑distance bus journeys, company due‑diligence, financial statements, motorway vignette information, and web pages rendered as Markdown. The service includes on‑chain pricing and supports one free call per day, after which usage is billed per call via card credits or USDC using the x402 payment method. Based in Prague, RICHTEG aims to streamline access to transport and corporate data for automated agents.
 
-**Areas:** AI data · Transit · Company enrichment · Due diligence · Crypto prices · Markets
+**Areas:** Ai Data · Transit · Company Enrichment · Due Diligence · Crypto Prices · Markets
 
 ## RICHTEG on APIs.io
 
 Everything profiled for RICHTEG is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/richteg-com/](https://apis.io/providers/richteg-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (22)
 
 - [RICHTEG Company API](https://apis.io/apis/richteg-com/richteg-com-company-api/) — The company API from RICHTEG, for company.
 - [RICHTEG Crypto API](https://apis.io/apis/richteg-com/richteg-com-crypto-api/) — The crypto API from RICHTEG, for crypto.
@@ -87,6 +87,15 @@ Everything profiled for RICHTEG is published on APIs.io rather than in this repo
 - [RICHTEG Vignette API](https://apis.io/apis/richteg-com/richteg-com-vignette-api/) — The vignette API from RICHTEG, for vignette.
 - [RICHTEG Web API](https://apis.io/apis/richteg-com/richteg-com-web-api/) — The web API from RICHTEG, for web.
 - [RICHTEG Web Search API](https://apis.io/apis/richteg-com/richteg-com-web-search-api/) — The web-search API from RICHTEG, for web-search.
+- [RICHTEG Domain API](https://apis.io/apis/richteg-com/richteg-com-domain-api/) — The domain API from RICHTEG, for domain.
+- [RICHTEG Exchange Rates API](https://apis.io/apis/richteg-com/richteg-com-exchange-rates-api/) — The exchange-rates API from RICHTEG, for exchange-rates.
+- [RICHTEG Llm API](https://apis.io/apis/richteg-com/richteg-com-llm-api/) — The llm API from RICHTEG, for llm.
+- [RICHTEG Opening Hours API](https://apis.io/apis/richteg-com/richteg-com-opening-hours-api/) — The opening-hours API from RICHTEG, for opening-hours.
+- [RICHTEG Person API](https://apis.io/apis/richteg-com/richteg-com-person-api/) — The person API from RICHTEG, for person.
+- [RICHTEG Sanctions API](https://apis.io/apis/richteg-com/richteg-com-sanctions-api/) — The sanctions API from RICHTEG, for sanctions.
+- [RICHTEG Things To Do API](https://apis.io/apis/richteg-com/richteg-com-things-to-do-api/) — The things-to-do API from RICHTEG, for things-to-do.
+- [RICHTEG Trip Planner API](https://apis.io/apis/richteg-com/richteg-com-trip-planner-api/) — The trip-planner API from RICHTEG, for trip-planner.
+- [RICHTEG Weather API](https://apis.io/apis/richteg-com/richteg-com-weather-api/) — The weather API from RICHTEG, for weather.
 
 ### Published properties
 
@@ -98,18 +107,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [RICHTEG Agentic Access](https://apis.io/agentic-access/richteg-com/richteg-com-agentic-access/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Richteg Com Context](https://apis.io/jsonld/richteg-com/richteg-com-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [RICHTEG API Rules](https://apis.io/rules/richteg-com/richteg-com-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [RICHTEG Authentication](https://apis.io/security/richteg-com/richteg-com-authentication/)
 - [RICHTEG Domain Security](https://apis.io/security/richteg-com/richteg-com-domain-security/)
+- [RICHTEG Vulnerability Disclosure](https://apis.io/security/richteg-com/richteg-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -123,43 +139,48 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://richteg.com/)
 - [Documentation](https://richteg.com/guides/)
+- [Getting started](https://richteg.com/guides/pay-per-call-api-x402-agent/)
 - [API reference](https://richteg.com/openapi.json)
 - [Pricing](https://richteg.com/pricing/)
+- [Sign up](https://richteg.com/credits/)
+- [Support](https://richteg.com/contact/)
+- [Security](https://richteg.com/.well-known/security.txt)
 - [Terms of service](https://richteg.com/terms/)
 - [Privacy policy](https://richteg.com/privacy/)
+- [Status](https://richteg.com/status)
 
 ## API Evangelist rating
 
-**Kin Score 47.3** — developing · rubric 0.27.0 · scored 2026-12-23
+**Kin Score 60.3** — strong · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 61.7 |
-| Contract quality | 50.0 |
+| Discoverability | 81.7 |
+| Contract quality | 60.5 |
 | Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 28.6 |
-| Access clarity | 60.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 50.5 |
+| Access clarity | 59.1 |
 
-**Agent readiness 37.2** — agent-ready
+**Agent readiness 52.8** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
-| Well Known Catalog | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -167,8 +188,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 32.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/richteg-com/](https://apis.io/providers/richteg-com/).
 
