@@ -72,7 +72,7 @@ RICHTEG provides real‑world intelligence for AI agents, offering data on Europ
 
 Everything profiled for RICHTEG is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/richteg-com/](https://apis.io/providers/richteg-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (22)
+### APIs (24)
 
 - [RICHTEG Company API](https://apis.io/apis/richteg-com/richteg-com-company-api/) — The company API from RICHTEG, for company.
 - [RICHTEG Crypto API](https://apis.io/apis/richteg-com/richteg-com-crypto-api/) — The crypto API from RICHTEG, for crypto.
@@ -96,10 +96,18 @@ Everything profiled for RICHTEG is published on APIs.io rather than in this repo
 - [RICHTEG Things To Do API](https://apis.io/apis/richteg-com/richteg-com-things-to-do-api/) — The things-to-do API from RICHTEG, for things-to-do.
 - [RICHTEG Trip Planner API](https://apis.io/apis/richteg-com/richteg-com-trip-planner-api/) — The trip-planner API from RICHTEG, for trip-planner.
 - [RICHTEG Weather API](https://apis.io/apis/richteg-com/richteg-com-weather-api/) — The weather API from RICHTEG, for weather.
+- [RICHTEG Prediction Markets API](https://apis.io/apis/richteg-com/richteg-com-prediction-markets-api/) — The prediction-markets API from RICHTEG, for prediction-markets.
+- [RICHTEG Tenders API](https://apis.io/apis/richteg-com/richteg-com-tenders-api/) — The tenders API from RICHTEG, for tenders.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [richteg-com-mcp.yml](https://apis.io/servers/richteg-com/richteg-com-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -151,32 +159,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 60.3** — strong · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 41.4** — developing · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 81.7 |
-| Contract quality | 60.5 |
-| Contract governance | 79.1 |
-| Operational transparency | 23.8 |
-| Developer ergonomics | 50.5 |
-| Access clarity | 59.1 |
+| Discoverability | 71.7 |
+| Contract quality | 59.8 |
+| Contract governance | 22.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 51.1 |
 
-**Agent readiness 52.8** — agent-native
+**Agent readiness 41.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | na |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | verified |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | documented (partial credit) |
+| Agent Skills | — |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -201,7 +209,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | full |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 32.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/richteg-com/](https://apis.io/providers/richteg-com/).
 
