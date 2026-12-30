@@ -159,18 +159,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.4** — developing · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 55.4** — strong · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.7 |
-| Contract quality | 59.8 |
+| Discoverability | 86.7 |
+| Contract quality | 63.9 |
 | Contract governance | 22.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 27.9 |
-| Access clarity | 51.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 50.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 41.3** — agent-ready (gated down from agent-native)
+**Agent readiness 48.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -180,11 +180,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -209,7 +209,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | full |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 20.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 32.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/richteg-com/](https://apis.io/providers/richteg-com/).
 
